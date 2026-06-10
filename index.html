@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>R Motors — Diagnóstico Instagram</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.js" defer></script>
+  <script src="js/charts.js" defer></script>
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="header">
+    <div class="container header__inner">
+      <div class="header__brand">
+        <div class="logo-mark">R</div>
+        <div>
+          <span class="header__name">R Motors</span>
+          <span class="header__handle">@rmotorsrv</span>
+        </div>
+      </div>
+      <div class="header__meta">
+        <span class="tag tag--orange">Diagnóstico Instagram</span>
+        <span class="tag tag--gray">Rio Verde, GO</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <!-- SCORE HERO -->
+    <section class="hero">
+      <div class="hero__score">
+        <span class="hero__number">4.2</span>
+        <span class="hero__total">/10</span>
+      </div>
+      <div class="hero__text">
+        <p class="hero__label">Score geral do perfil</p>
+        <p class="hero__desc">Base de seguidores acima da média local, porém subutilizada por baixo volume e engajamento crítico de conteúdo.</p>
+      </div>
+      <div class="hero__bar-wrap">
+        <div class="hero__bar">
+          <div class="hero__bar-fill" style="width: 42%"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MÉTRICAS PRINCIPAIS -->
+    <section class="section">
+      <p class="section__label">Visão geral do perfil</p>
+      <div class="metrics-grid">
+        <div class="metric-card">
+          <p class="metric-card__label">Seguidores</p>
+          <p class="metric-card__value">8.975</p>
+          <span class="tag tag--green">Bom para a cidade</span>
+        </div>
+        <div class="metric-card">
+          <p class="metric-card__label">Seguindo</p>
+          <p class="metric-card__value">933</p>
+          <span class="tag tag--green">Ratio 9,6:1 saudável</span>
+        </div>
+        <div class="metric-card">
+          <p class="metric-card__label">Total de posts</p>
+          <p class="metric-card__value">30</p>
+          <span class="tag tag--red">Muito baixo</span>
+        </div>
+        <div class="metric-card">
+          <p class="metric-card__label">Posts / 1k seguidores</p>
+          <p class="metric-card__value">3,3</p>
+          <span class="tag tag--red">Ideal: 20–40</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- GRID DUPLO: ENGAJAMENTO + QUALIDADE -->
+    <div class="grid-2">
+
+      <section class="card">
+        <h2 class="card__title">Engajamento</h2>
+        <div class="stat-list">
+          <div class="stat-row">
+            <span class="stat-row__label">Curtidas médias por post</span>
+            <span class="stat-row__value">1–3</span>
+          </div>
+          <div class="stat-row">
+            <span class="stat-row__label">Comentários médios por post</span>
+            <span class="stat-row__value">~0</span>
+          </div>
+          <div class="stat-row">
+            <span class="stat-row__label">Taxa de engajamento estimada</span>
+            <span class="tag tag--red">0,01–0,03%</span>
+          </div>
+          <div class="stat-row">
+            <span class="stat-row__label">Benchmark setor automotivo</span>
+            <span class="tag tag--green">1,5–3%</span>
+          </div>
+          <div class="stat-row">
+            <span class="stat-row__label">Uso de Reels</span>
+            <span class="tag tag--orange">Presente, mas pouco</span>
+          </div>
+          <div class="stat-row">
+            <span class="stat-row__label">Stories ativos</span>
+            <span class="tag tag--orange">Não identificado</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2 class="card__title">Qualidade do conteúdo</h2>
+        <div class="bar-list">
+          <div class="bar-item">
+            <div class="bar-item__top">
+              <span>Identidade visual</span><span class="bar-item__score">7/10</span>
+            </div>
+            <div class="bar-track"><div class="bar-fill bar-fill--blue" style="width:70%"></div></div>
+          </div>
+          <div class="bar-item">
+            <div class="bar-item__top">
+              <span>Qualidade das fotos</span><span class="bar-item__score">5/10</span>
+            </div>
+            <div class="bar-track"><div class="bar-fill bar-fill--orange" style="width:50%"></div></div>
+          </div>
+          <div class="bar-item">
+            <div class="bar-item__top">
+              <span>Consistência de posts</span><span class="bar-item__score">3/10</span>
+            </div>
+            <div class="bar-track"><div class="bar-fill bar-fill--red" style="width:30%"></div></div>
+          </div>
+          <div class="bar-item">
+            <div class="bar-item__top">
+              <span>Copywriting e CTA</span><span class="bar-item__score">6/10</span>
+            </div>
+            <div class="bar-track"><div class="bar-fill bar-fill--orange" style="width:60%"></div></div>
+          </div>
+          <div class="bar-item">
+            <div class="bar-item__top">
+              <span>Destaques organizados</span><span class="bar-item__score">4/10</span>
+            </div>
+            <div class="bar-track"><div class="bar-fill bar-fill--red" style="width:40%"></div></div>
+          </div>
+          <div class="bar-item">
+            <div class="bar-item__top">
+              <span>Bio otimizada</span><span class="bar-item__score">5/10</span>
+            </div>
+            <div class="bar-track"><div class="bar-fill bar-fill--orange" style="width:50%"></div></div>
+          </div>
+        </div>
+      </section>
+
+    </div>
+
+    <!-- GRID DUPLO: CONTEÚDO + CONCORRENTES -->
+    <div class="grid-2">
+
+      <section class="card">
+        <h2 class="card__title">Mix de conteúdo</h2>
+        <div class="chart-wrap chart-wrap--donut">
+          <canvas id="contentChart" role="img" aria-label="Donut chart do mix de conteúdo: anúncio de veículo 40%, arte promocional 30%, Reels 20%, institucional 10%">
+            Anúncio de veículo 40%, arte promocional 30%, Reels 20%, institucional 10%.
+          </canvas>
+        </div>
+        <div class="chart-legend">
+          <span class="legend-item"><span class="legend-dot" style="background:#E87B2E"></span>Anúncio veículo 40%</span>
+          <span class="legend-item"><span class="legend-dot" style="background:#1a1a2e"></span>Arte promo 30%</span>
+          <span class="legend-item"><span class="legend-dot" style="background:#4a9eca"></span>Reels 20%</span>
+          <span class="legend-item"><span class="legend-dot" style="background:#aaa"></span>Institucional 10%</span>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2 class="card__title">Comparativo local — Rio Verde/GO</h2>
+        <div class="comp-list">
+          <div class="comp-row comp-row--highlight">
+            <span class="comp-row__name">R Motors</span>
+            <div class="comp-row__bar-wrap">
+              <div class="comp-row__bar" style="width:53%"></div>
+            </div>
+            <span class="comp-row__num">8.975</span>
+          </div>
+          <div class="comp-row">
+            <span class="comp-row__name comp-row__name--muted">@reimotorsrv</span>
+            <div class="comp-row__bar-wrap">
+              <div class="comp-row__bar comp-row__bar--gray" style="width:100%"></div>
+            </div>
+            <span class="comp-row__num comp-row__num--muted">17.000</span>
+          </div>
+          <div class="comp-row">
+            <span class="comp-row__name comp-row__name--muted">@automotorsrv</span>
+            <div class="comp-row__bar-wrap">
+              <div class="comp-row__bar comp-row__bar--gray" style="width:44%"></div>
+            </div>
+            <span class="comp-row__num comp-row__num--muted">7.385</span>
+          </div>
+        </div>
+        <p class="comp-note">R Motors é 2º em seguidores localmente, porém com volume de conteúdo muito inferior ao líder.</p>
+      </section>
+
+    </div>
+
+    <!-- OPORTUNIDADES -->
+    <section class="card">
+      <h2 class="card__title">Pontos críticos e oportunidades</h2>
+      <div class="opp-list">
+
+        <div class="opp-item opp-item--red">
+          <div class="opp-num">1</div>
+          <div class="opp-body">
+            <p class="opp-title">Volume de posts extremamente baixo — apenas 30 no total</p>
+            <p class="opp-desc">O concorrente @reimotorsrv tem mais de 1.300 posts. Com 8.975 seguidores e somente 30 posts, o algoritmo praticamente não distribui o conteúdo. Meta ideal: 20–25 posts por mês.</p>
+          </div>
+        </div>
+
+        <div class="opp-item opp-item--red">
+          <div class="opp-num">2</div>
+          <div class="opp-body">
+            <p class="opp-title">Engajamento próximo de zero — posts com 1 curtida e 0 comentários</p>
+            <p class="opp-desc">Ausência de estratégia de conteúdo e falta de interação com a audiência. Necessário calendário editorial com CTAs direcionados para WhatsApp e comentários.</p>
+          </div>
+        </div>
+
+        <div class="opp-item opp-item--orange">
+          <div class="opp-num">3</div>
+          <div class="opp-body">
+            <p class="opp-title">Fotos de veículos com qualidade irregular — sem padrão fotográfico</p>
+            <p class="opp-desc">Alguns posts têm arte gráfica com identidade visual, outros são fotos simples sem tratamento. Implementar padrão fotográfico (ângulos, luz, fundo limpo) aumenta percepção de valor.</p>
+          </div>
+        </div>
+
+        <div class="opp-item opp-item--blue">
+          <div class="opp-num">4</div>
+          <div class="opp-body">
+            <p class="opp-title">Reels com potencial — explorar tour dos carros e entrega ao cliente</p>
+            <p class="opp-desc">Os Reels identificados têm boa identidade visual mas baixo volume. Tours de 60–90s dos veículos e vídeos de entrega ao cliente geram alto engajamento orgânico no segmento automotivo.</p>
+          </div>
+        </div>
+
+        <div class="opp-item opp-item--blue">
+          <div class="opp-num">5</div>
+          <div class="opp-body">
+            <p class="opp-title">Bio incompleta — sem link direto para WhatsApp nem horário de atendimento</p>
+            <p class="opp-desc">A bio atual descreve o negócio mas não converte. Adicionar link WhatsApp/Linktree, horário, cidade e CTA direto pode aumentar conversão de visita para contato em até 3x.</p>
+          </div>
+        </div>
+
+        <div class="opp-item opp-item--green">
+          <div class="opp-num">6</div>
+          <div class="opp-body">
+            <p class="opp-title">Destaques do perfil ausentes ou não organizados</p>
+            <p class="opp-desc">Criar destaques com: Estoque, Financiamento, Depoimentos, Como comprar. Isso serve como vitrine permanente e aumenta credibilidade para novos visitantes do perfil.</p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p>Relatório gerado para proposta comercial · <strong>R Motors @rmotorsrv</strong></p>
+    </div>
+  </footer>
+
+</body>
+</html>
